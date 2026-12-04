@@ -1,1 +1,1 @@
-# ai_labour_market
+# ai-labour-market
